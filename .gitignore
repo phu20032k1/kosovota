@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+*.log
+.env*
+.DS_Store
+
+*.tsbuildinfo
+
+/src/generated/prisma
+
+# Runtime data
+*.db
+*.db-journal
+/public/uploads/*
+!/public/uploads/.gitkeep
